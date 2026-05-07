@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 88" role="img" aria-label="TROKA">
+  <title>TROKA</title>
+  
+  <g fill="#E63027">
+    
+    <rect x="2" y="4" width="236" height="6"></rect>
+    
+    <rect x="2" y="62" width="236" height="6"></rect>
+    
+    <polygon points="232,4 238,4 238,68 232,68"></polygon>
+  </g>
+  
+  <g fill="#E63027" font-family="Barlow, sans-serif" font-weight="900" font-size="62" letter-spacing="2">
+    <text x="120" y="56" text-anchor="middle" font-stretch="condensed">TROKA</text>
+  </g>
+  
+  <text x="238" y="84" text-anchor="end" fill="#111111" font-family="Barlow, sans-serif" font-weight="700" font-size="11" letter-spacing="0.5">GmbH + Co. KG</text>
+</svg>

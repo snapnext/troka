@@ -1,0 +1,220 @@
+/* TROKA Design System — Colors & Typography
+   ------------------------------------------------------------------
+   One sans family (Barlow). One accent color (TROKA red).
+   Generous whitespace. Photography-first. Sharp by default.
+   Note: short-notes spec'd Inter Tight, but the brand owner shipped
+   Barlow TTFs — Barlow is the source of truth here.
+*/
+
+/* ---------- Webfonts (Barlow, self-hosted) ---------- */
+@font-face { font-family: "Barlow"; src: url("../fonts/Barlow-Thin.ttf") format("truetype");          font-weight: 100; font-style: normal; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("../fonts/Barlow-ThinItalic.ttf") format("truetype");    font-weight: 100; font-style: italic; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("../fonts/Barlow-ExtraLight.ttf") format("truetype");    font-weight: 200; font-style: normal; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("../fonts/Barlow-ExtraLightItalic.ttf") format("truetype"); font-weight: 200; font-style: italic; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("../fonts/Barlow-Light.ttf") format("truetype");         font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("../fonts/Barlow-LightItalic.ttf") format("truetype");   font-weight: 300; font-style: italic; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("../fonts/Barlow-Regular.ttf") format("truetype");       font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("../fonts/Barlow-Italic.ttf") format("truetype");        font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("../fonts/Barlow-Medium.ttf") format("truetype");        font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("../fonts/Barlow-MediumItalic.ttf") format("truetype");  font-weight: 500; font-style: italic; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("../fonts/Barlow-SemiBold.ttf") format("truetype");      font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("../fonts/Barlow-SemiBoldItalic.ttf") format("truetype"); font-weight: 600; font-style: italic; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("../fonts/Barlow-Bold.ttf") format("truetype");          font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("../fonts/Barlow-BoldItalic.ttf") format("truetype");    font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("../fonts/Barlow-ExtraBold.ttf") format("truetype");     font-weight: 800; font-style: normal; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("../fonts/Barlow-ExtraBoldItalic.ttf") format("truetype"); font-weight: 800; font-style: italic; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("../fonts/Barlow-Black.ttf") format("truetype");         font-weight: 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("../fonts/Barlow-BlackItalic.ttf") format("truetype");   font-weight: 900; font-style: italic; font-display: swap; }
+
+:root {
+  /* ---------- Color tokens ---------- */
+  /* Brand */
+  --troka-red:        #E63027;   /* primary CTA / hairline accents / logo */
+  --troka-red-hover:  #D02822;   /* 8% darker on hover */
+  --troka-red-active: #B82019;   /* 12% darker on press */
+
+  /* Neutrals */
+  --ink:        #111111;   /* headings, primary text */
+  --body:       #5C5C5C;   /* body copy, captions */
+  --muted:      #8A8A8A;   /* metadata, timestamps */
+  --hairline:   #E5E5E5;   /* borders, dividers */
+  --surface:    #FFFFFF;   /* cards, default surface */
+  --canvas:     #FAFAFA;   /* page background, subtle alt */
+
+  /* Semantic shortcuts */
+  --fg-1:       var(--ink);
+  --fg-2:       var(--body);
+  --fg-3:       var(--muted);
+  --bg-1:       var(--surface);
+  --bg-2:       var(--canvas);
+  --border:     var(--hairline);
+  --accent:     var(--troka-red);
+
+  /* Focus */
+  --focus-ring: 0 0 0 2px var(--surface), 0 0 0 4px var(--troka-red);
+
+  /* ---------- Typography ---------- */
+  --font-sans: "Barlow", ui-sans-serif, system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+
+  /* Type scale (desktop) — Barlow runs slightly tighter than Inter, so headings use 700 not 800 */
+  --t-display:  64px;
+  --t-h1:       48px;
+  --t-h2:       32px;
+  --t-h3:       22px;
+  --t-body-l:   18px;
+  --t-body:     16px;
+  --t-caption:  13px;
+  --t-eyebrow:  12px;
+
+  /* Tracking */
+  --tr-display: -0.02em;
+  --tr-h1:      -0.015em;
+  --tr-h2:      -0.01em;
+  --tr-h3:       0em;
+  --tr-eyebrow:  0.08em;
+  --tr-caption:  0.02em;
+
+  /* Leading */
+  --lh-display: 1.05;
+  --lh-h1:      1.10;
+  --lh-h2:      1.20;
+  --lh-h3:      1.30;
+  --lh-body-l:  1.65;
+  --lh-body:    1.60;
+  --lh-caption: 1.40;
+
+  /* ---------- Spacing (8px base) ---------- */
+  --space-1:   4px;
+  --space-2:   8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+  --space-32: 128px;
+
+  /* ---------- Radius ---------- */
+  --radius-sharp: 0;
+  --radius-sm:    4px;
+  --radius-md:    6px;
+
+  /* ---------- Shadow ---------- */
+  --shadow-none: none;
+  --shadow-sm:   0 1px 2px rgba(17, 17, 17, 0.06);
+  --shadow-md:   0 4px 16px rgba(17, 17, 17, 0.06);
+
+  /* ---------- Layout ---------- */
+  --container-max: 1152px;   /* max-w-6xl, editorial */
+  --gutter:        24px;
+  --header-h:      72px;
+  --header-h-sm:   56px;
+
+  /* ---------- Motion ---------- */
+  --dur-fast:   150ms;
+  --dur-base:   200ms;
+  --dur-mid:    280ms;
+  --dur-slow:   400ms;
+  --ease-out:   cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ---------- Mobile down-sizing ---------- */
+@media (max-width: 767px) {
+  :root {
+    --t-display: 40px;
+    --t-h1:      32px;
+    --t-h2:      24px;
+    --t-h3:      20px;
+    --t-body-l:  17px;
+  }
+}
+
+/* ---------- Base elements ---------- */
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: var(--t-body);
+  line-height: var(--lh-body);
+  font-feature-settings: "ss01", "cv11";
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4, h5, h6 { color: var(--ink); margin: 0; font-weight: 700; }
+
+h1, .t-h1 {
+  font-size: var(--t-h1);
+  letter-spacing: var(--tr-h1);
+  line-height: var(--lh-h1);
+  font-weight: 700;
+}
+h2, .t-h2 {
+  font-size: var(--t-h2);
+  letter-spacing: var(--tr-h2);
+  line-height: var(--lh-h2);
+  font-weight: 600;
+}
+h3, .t-h3 {
+  font-size: var(--t-h3);
+  letter-spacing: var(--tr-h3);
+  line-height: var(--lh-h3);
+  font-weight: 600;
+}
+.t-display {
+  font-size: var(--t-display);
+  letter-spacing: var(--tr-display);
+  line-height: var(--lh-display);
+  font-weight: 700;
+}
+.t-body-l {
+  font-size: var(--t-body-l);
+  line-height: var(--lh-body-l);
+  color: var(--body);
+}
+.t-body, p {
+  font-size: var(--t-body);
+  line-height: var(--lh-body);
+  color: var(--body);
+  max-width: 66ch;
+}
+.t-caption {
+  font-size: var(--t-caption);
+  letter-spacing: var(--tr-caption);
+  line-height: var(--lh-caption);
+  color: var(--muted);
+  font-weight: 500;
+}
+.t-eyebrow {
+  font-size: var(--t-eyebrow);
+  letter-spacing: var(--tr-eyebrow);
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--troka-red);
+}
+
+/* ---------- Focus ring (always visible) ---------- */
+:focus-visible {
+  outline: 2px solid var(--troka-red);
+  outline-offset: 2px;
+}
+
+/* ---------- Utility ---------- */
+.container { max-width: var(--container-max); margin-inline: auto; padding-inline: var(--gutter); }
+.hairline  { border: 0; border-top: 1px solid var(--hairline); }
+.accent    { color: var(--troka-red); }
+.divider-red { height: 2px; background: var(--troka-red); width: 32px; }
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
